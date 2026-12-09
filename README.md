@@ -8,7 +8,7 @@ Entry for the [Describe Your Cat in One Line](https://make.fun/c/u-jackxyz72-des
 
 `main.ts` writes a single line describing my cat to `/output/entry.txt` — one sentence, under 200 characters, one exact ritual:
 
-> My grey tabby Biscuit waits until I sit down with tea, then claims the warm laptop keyboard as his throne and types three pages of nonsense before falling asleep on the space bar.
+> My grey tabby Biscuit waits until I sit down with tea, then claims the warm laptop keyboard as his throne and hammers out three pages of pure nonsense before falling asleep on the space bar.
 
 Run it with Node 22.18+:
 

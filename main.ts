@@ -3,7 +3,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // One line describing my cat: one exact scene, one ritual, one small crime.
 // Exactly one sentence, 1-200 characters (checked at runtime below).
 const ENTRY =
-  "My grey tabby Biscuit waits until I sit down with tea, then claims the warm laptop keyboard as his throne and types three pages of nonsense before falling asleep on the space bar.";
+  "My grey tabby Biscuit waits until I sit down with tea, then claims the warm laptop keyboard as his throne and hammers out three pages of pure nonsense before falling asleep on the space bar.";
 
 // Sentence counting done the careful way: a . ! ? only ends a sentence
 // when followed by whitespace or the end of the line, so a period inside
